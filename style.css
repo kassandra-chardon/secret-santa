@@ -123,6 +123,20 @@ nav ul {
     font-family: "Capsuula";
 }
 
+#jaimeoupas > div{
+    display: flex;
+    gap: 2rem;
+}
 
+.oupas{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 2rem;
+    padding: 2rem;
+    background-color: var(--vert);
+    color: var(--blanc);
+    border-radius: 8px;
+    border: 4px solid var(--or);
+}
 
    

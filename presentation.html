@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Secret Santa</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body id="haut">
@@ -26,9 +27,8 @@
         <section id="budget">
             <h2>Le budget</h2>
             <img src="budget.jpg" alt="image représentant une calculatrice et de la monnaie">
-
             <p>Fixer votre budget en fonction des moyens de chacun des 
-               participants.
+                participants.
             </p>
         </section>
 
@@ -49,25 +49,26 @@
                 il est possible que vous ne connaissiez pas bien cette personne. 
                 Nous avons donc pensé à ajouter une catégorie facultative permettant
                 aux participants de lister quelques éléments qu'ils aiment 
-                <strong>ET</strong>qu'ils détestent. 
+                <strong>ET</strong> qu'ils détestent. 
             </p>
-            <article id="jaime">
+            <div>
+            <article class="oupas">
                 <h3>Ce que j'aime :</h3>
-                <dl>
-                    <dt>Par exemple :</dt>
-                    <dd>une couleur,</dd>
-                    <dd>un type d'humour,</dd>
-                    <dd>des figurines...</dd>
-                </dl>
+                <ul>
+                    <li>une couleur,</li>
+                    <li>un type d'humour,</li>
+                    <li>des figurines...</li>
+                </ul>
             </article>
-            <article id="jaimepas">
+            <article class="oupas">
                 <h3>Ce que je déteste :</h3>
-                <dl>
-                    <dt>Par exemple :</dt>
-                    <dd>une couleur,</dd>
-                    <dd>un type d'humour...</dd>
-                </dl>
+                <ul>
+                    <li>une couleur,</li>
+                    <li>un type d'humour,</li>
+                    <li>des figurines...</li>
+                </ul>
             </article>
+            </div>
         </section>
     </main>
 
@@ -79,6 +80,5 @@
        <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON</p>
        <a href="#haut">Retour en haut</a>
     </footer>
-
 </body>
 </html>
