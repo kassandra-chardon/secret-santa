@@ -1,0 +1,128 @@
+/* ========== Polices et variables ========== */
+
+@font-face {
+    font-family: "Candara";
+    src: url("./fonts/Candara.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Capsuula";
+    src: url("./fonts/Capsuula.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --blanc: #F8F6F0;
+    --vert: #1F4D2B;
+    --rouge: #B3121F;
+    --or: #C9A227;
+    --noir: #131313;
+    --fond: var(--blanc);
+    --fond-sombre: var(--vert);
+    --texte: var(--noir);
+    --accent: var(--rouge);
+    --police-texte: "Candara", Arial, sans-serif;
+}
+
+
+/* ========== Eléments de base ========== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+    color: var(--texte);
+    background-color: var(--fond);
+    font-family: var(--police-texte);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: 800;
+}
+
+a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
+}
+
+a:hover {
+    color: var(--blanc);
+    background-color: var(--rouge);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    
+}
+
+/* ========== Mise en page ========== */
+
+#intro {
+    background-color: var(--vert);
+    color: var(--blanc);
+    border-radius: 8px;
+    padding: 0.5rem;
+    margin: 0.5rem;
+}
+
+#intro a {
+    color: var(--blanc);
+    font-weight: 600;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
+    padding: 0.5rem;
+    background-color: var(--rouge);
+    border: 2px solid var(--rouge);
+    border-radius: 8px;
+}
+
+#intro a:hover {
+    color: var(--or);
+    background-color: var(--vert);
+    border-color: var(--or);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#pour-qui > div {
+    display: flex;
+    gap: 2rem;
+}
+
+.public-vise {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 auto;
+    margin: 2rem;
+    padding: 2rem;
+    background-color: var(--vert);
+    color: var(--blanc);
+    border-radius: 8px;
+    border: 2px solid var(--or);
+}
+
+.public-vise h3, .public-vise p {
+    font-family: "Capsuula";
+}
+
+
+
+   

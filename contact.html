@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Santa - Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="haut">
+
+    <header>
+        <p><a href="index.html">Secret Santa</a></p>
+        <nav>
+            <ul>
+                <li><a href="presentation.html">Présentation</a></li>
+                <li><a href="index.html#pour-qui">Pour qui ?</a></li>
+                <li><a href="presentation.html#participants">Les participants</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contact</h1>
+            <p>Une question ou une suggestion d'amélioration ? 
+                Ecrivez-nous, nous répondons sous 48h.</p>
+        </section>
+        <section>
+            <h2>Formulaire de contact</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+
+                    <p>
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" 
+                        placeholder="Martin" required>
+                    </p>
+                    <p>
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom" name="prenom" 
+                        placeholder="Léa" required>
+                    </p>
+                    <p>
+                        <label for="email">Adresse mail</label>
+                        <input type="text" id="email" name="email" 
+                        placeholder="léa.martin@exemple.fr" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Votre message</legend>
+
+                    <p>
+                        <label for="motif">Motif</label>
+                        <select id="motif" name="motif" required>
+                            <option value="">-- Choisissez un motif --</option>
+                            <option value="question">Question</option>
+                            <option value="suggestion">Suggestion</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="checkbox" id="consentement" name="consentement" required>
+                    <label for="consentement">
+                        J'accepte que mes informations soient utilisées pour me recontacter.
+                    </label>
+                </p>
+
+                <p>
+                    <button type="submit">Envoyer</button>
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+       <ul>
+        <li><a href="contact.html">Nous contacter</a></li>
+        <li><a href="mentions-legales">Mentions légales</a></li>
+       </ul>
+       <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON</p>
+       <a href="#haut">Retour en haut</a>
+    </footer>
+
+</body>
