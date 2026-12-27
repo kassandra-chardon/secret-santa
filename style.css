@@ -52,6 +52,7 @@ body {
 }
 h1 {
     font-family: var(--police-titre);
+    font-size: 4rem;
 }
 
 h2, h3 {
@@ -79,15 +80,12 @@ img {
 
 /* ========== Mise en page ========== */
 
-#intro {
-    background-color: var(--vert);
-    color: var(--blanc);
-    border-radius: 8px;
-    padding: 0.5rem;
-    margin: 0.5rem;
+#titre {
+    color: var(--noir);
+    text-align: center;
 }
 
-#intro a {
+#titre a {
     color: var(--blanc);
     font-weight: 600;
     text-decoration-thickness: 1px;
@@ -98,7 +96,7 @@ img {
     border-radius: 8px;
 }
 
-#intro a:hover {
+#titre a:hover {
     color: var(--or);
     background-color: var(--vert);
     border-color: var(--or);
@@ -111,6 +109,12 @@ header {
     align-items: center;
     background-color: var(--blanc);
 }
+
+ header > p > a {
+    color : var(--vert);
+    text-decoration: none;
+    font-size: 1.5rem;
+ }
 
 header nav a {
     color: var(--noir);
