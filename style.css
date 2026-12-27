@@ -104,6 +104,25 @@ img {
     border-color: var(--or);
 }
 
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--blanc);
+}
+
+header nav a {
+    color: var(--noir);
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+
+header nav a:hover, header nav a.actif {
+    border-bottom: 2px solid var(--or)
+}
+
 nav ul {
     display: flex;
     flex-wrap: wrap;
@@ -128,10 +147,6 @@ nav ul {
     color: var(--blanc);
     border-radius: 8px;
     border: 2px solid var(--or);
-}
-
-.public-vise h3, .public-vise p {
-    font-family: "Capsuula";
 }
 
 #jaimeoupas > div{
