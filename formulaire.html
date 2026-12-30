@@ -32,7 +32,7 @@
         </nav>
     </header>
 
-    <main>
+    <main id="contenu">
         <h1>Formulaire d'inscription des participants et du budget maximum</h1>
         <section id="titre">
             <h2>Ma participation au Secret Santa</h2>
@@ -48,13 +48,12 @@
                     <input type="email" id="email" name="email"
                            placeholder="prenom.nom@exemple.fr" required>
                     </p>
-                    <p>
                 </fieldset>
                 <fieldset>
                     <legend>Budget maximum par participant</legend>
                     <p>
-                    <label for="motif">Motif</label>
-                    <select id="motif" name="motif" required>
+                    <label for="budget">Budget maximum</label>
+                    <select id="budget" name="budget" required>
                         <option value="">-- Choisissez un montant --</option>
                         <option value="cinq">5 &euro;</option>
                         <option value="dix">10 &euro;</option>
@@ -81,7 +80,7 @@
     </main>
 
    <footer>
-    <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON – <a href="mentions-legales.html" aria-current="page">Mentions légales et confidentialité</a></p>
+    <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON – <a href="mentions-legales.html">Mentions légales et confidentialité</a></p>
     <a href="contact.html">Nous contacter</a>
 <!--On a préféré, après demande d'explications auprès de Gemini, mettre la flêche qui était plus "pro" comme toi-->
     <a href="#haut" class="retour-haut">

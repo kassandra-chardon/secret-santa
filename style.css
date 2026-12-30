@@ -202,10 +202,21 @@ nav ul {
     flex-wrap: wrap;
     margin: 2rem;
     padding: 2rem;
-    background-color: var(--vert);
     color: var(--blanc);
     border-radius: 8px;
     border: 4px solid var(--or);
+}
+
+.oupas h3 {
+  font-family: var(--police-texte);
+}
+
+.oupas.jaime {
+  background-color: var(--vert);
+}
+
+.oupas.deteste {
+  background-color: var(--rouge);
 }
 
 :focus-visible {
