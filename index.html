@@ -21,9 +21,9 @@
     <!-- ========== EN-TÊTE : identique sur toutes les pages ========== -->
     <header>
         <p><a href="index.html">Secret Santa</a></p>
-        <nav>
+        <nav aria-label="Principale">
             <ul>
-                <li><a href="index.html" class="actif">Accueil</a></li>
+                <li><a href="index.html" class="actif" aria-current="page">Accueil</a></li>
                 <li><a href="presentation.html">Présentation</a></li>
                 <li><a href="index.html#pour-qui">Pour qui ?</a></li>
                 <li><a href="presentation.html#participants">Les participants</a></li>
@@ -43,7 +43,7 @@
         </section>
 
         <!-- Sommaire interne : liens vers les id des sections (ancres) -->
-        <nav>
+        <nav aria-label="Sommaire">
             <ul>
                 <li><a href="#principe">Le principe</a></li>
                 <li><a href="#fonctionnalites">Les fonctionnalités</a></li>
@@ -133,10 +133,15 @@
     <footer>
        <ul>
         <li><a href="contact.html">Nous contacter</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
        </ul>
-       <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON</p>
-       <a href="#haut">Retour en haut</a>
+       <p>&copy; 2026 Emilie FERRIERE et Kassandra CHARDON – <a href="mentions-legales.html">Mentions légales et confidentialité</a></p>
+       <!--On a préféré, après demande d'explications auprès de Gemini, mettre la flêche qui était plus "pro" comme toi-->
+       <a href="#haut" class="retour-haut">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+         <path d="M12 19V5M5 12l7-7 7 7"></path>
+        </svg>
+        <span class="visuellement-cache">Retour en haut</span>
+       </a>
     </footer>
 
 </body>
