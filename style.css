@@ -34,6 +34,7 @@
     --police-texte: "Nunito", Arial, sans-serif;
     --police-titre: "Mountains", Arial, sans-serif;
     --police-petit-titre: "Berkshire", Arial, sans-serif;
+    --largeur: 60rem;
 }
 
 
@@ -80,6 +81,31 @@ img {
 }
 
 /* ========== Mise en page ========== */
+
+header,
+main > *,
+footer {
+  padding-left: max(1.5rem, (100% - var(--largeur)) / 2);
+  padding-right: max(1.5rem, (100% - var(--largeur)) / 2);
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  text-align: center;
+  color: var(--noir);
+  background-color: var(white);
+  border-top: 0.5px solid var(--or);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.875rem;
+}
 
 #titre, h1 {
     color: var(--noir);
@@ -319,14 +345,6 @@ nav ul {
     flex-direction: row;
     justify-content: space-between;
     text-align: right;
-  }
-
-  .ecole {
-    text-align: left;
-  }
-
-  footer ul {
-    justify-content: flex-end;
   }
 
   .bouton {
