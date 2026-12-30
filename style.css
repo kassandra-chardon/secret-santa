@@ -44,6 +44,7 @@
 }
 
 body {
+    margin: 0;
     color: var(--texte);
     background-color: var(--fond);
     font-family: var(--police-texte);
@@ -80,7 +81,7 @@ img {
 
 /* ========== Mise en page ========== */
 
-#titre {
+#titre, h1 {
     color: var(--noir);
     text-align: center;
 }
@@ -107,10 +108,22 @@ header {
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    background-color: var(--blanc);
+    background-color: white;
+    padding: 7px;
+    border-bottom: 0.5px solid var(--or);
+}
+
+header p a::before {
+    content: "";
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-right: 0.5rem;
+    background: url("images/giftbox.png") center / contain no-repeat;
 }
 
  header > p > a {
+    display: inline-flex;
+    vertical-align: middle;
     color : var(--vert);
     text-decoration: none;
     font-size: 1.5rem;
