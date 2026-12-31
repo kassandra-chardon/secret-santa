@@ -38,34 +38,37 @@
             <p>Une question ou une suggestion d'amélioration ? 
                 Écrivez-nous, nous répondons sous 48h.</p>
         </section>
+
         <section>
             <h2>Formulaire de contact</h2>
             <form action="#" method="post">
-                <fieldset>
+                <p>Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+                
+                <fieldset class="coordonnees">
                     <legend>Vos coordonnées</legend>
 
                     <p>
-                        <label for="nom">Nom</label>
+                        <label for="nom">Nom <span aria-hidden="true">*</span></label>
                         <input type="text" id="nom" name="nom" 
                         placeholder="Martin" required>
                     </p>
                     <p>
-                        <label for="prenom">Prénom</label>
+                        <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
                         <input type="text" id="prenom" name="prenom" 
                         placeholder="Léa" required>
                     </p>
                     <p>
-                        <label for="email">Adresse mail</label>
+                        <label for="email">Adresse mail <span aria-hidden="true">*</span></label>
                         <input type="email" id="email" name="email" 
                         placeholder="léa.martin@exemple.fr" required>
                     </p>
                 </fieldset>
 
-                <fieldset>
+                <fieldset class="message">
                     <legend>Votre message</legend>
 
                     <p>
-                        <label for="motif">Motif</label>
+                        <label for="motif">Motif <span aria-hidden="true">*</span></label>
                         <select id="motif" name="motif" required>
                             <option value="">-- Choisissez un motif --</option>
                             <option value="question">Question</option>
@@ -75,7 +78,7 @@
                     </p>
 
                     <p>
-                        <label for="message">Message</label>
+                        <label for="message">Message <span aria-hidden="true">*</span></label>
                         <textarea id="message" name="message" rows="6" required></textarea>
                     </p>
                 </fieldset>
@@ -83,7 +86,8 @@
                 <p>
                     <input type="checkbox" id="consentement" name="consentement" required>
                     <label for="consentement">
-                        J'accepte que mes informations soient utilisées pour me recontacter.
+                        J'accepte que mes informations soient utilisées pour me recontacter. 
+                        <span aria-hidden="true">*</span>
                     </label>
                 </p>
 
@@ -91,6 +95,14 @@
                     <button type="submit">Envoyer</button>
                 </p>
 
+                <!-- Information sur les données (RGPD) : au plus près du formulaire,
+               avec un lien vers la politique de confidentialité complète -->
+                <p class="mention-donnees">
+                Vos données servent uniquement à répondre à votre message.
+                Elles sont conservées un an au plus après notre dernier échange.
+                Pour en savoir plus et exercer vos droits :
+                <a href="mentions-legales.html#confidentialite">politique de confidentialité</a>.
+                </p>
             </form>
         </section>
 
