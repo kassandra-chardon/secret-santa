@@ -207,15 +207,13 @@ main nav ul {
 
 #pour-qui > div {
     display: flex;
-    gap: 2rem;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .public-vise {
-    display: flex;
-    flex-wrap: wrap;
-    flex: 1 1 auto;
-    margin: 2rem;
-    padding: 2rem;
+    flex: 1;
+    padding: 1.5rem;
     background-color: var(--vert);
     color: var(--blanc);
     border-radius: 8px;
@@ -308,16 +306,18 @@ textarea {
 }
 
 .champs-coteacote p {
-    flex: 1;
-    min-width: 220px;
+    flex: 1 1 220px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.5rem;
+    margin: 0;
 }
 
 .champs-coteacote textarea {
     width: 100%; /* pour que les deux zones prennent toute la largeur de leur colonne */
+    height: 8rem;        /* force la même hauteur pour les deux zones */
+    resize: vertical;    /* permet d'agrandir seulement en hauteur si besoin */
 }
 
 :focus-visible {
@@ -383,13 +383,24 @@ textarea {
 /* Défilement doux vers les ancres, sauf si l'utilisateur
    a demandé à son système de réduire les animations */
 @media (prefers-reduced-motion: no-preference) {
-  /*html {
+  html {
     scroll-behavior: smooth;
-  }*/
+  }
 }
 
 /* Tablette et ordinateur (à partir de 48em, soit 768 px) */
 @media (min-width: 48em) {
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  main,
+  section {
+    scroll-margin-top: 5rem;
+  }
 
   h2 {
     font-size: 1.8rem;
@@ -410,22 +421,10 @@ textarea {
     justify-content: space-between;
     text-align: right;
   }
+
+  #pour-qui > div {
+    flex-direction: row;
+    gap: 2rem;
 }
 
-@media (min-width: 64em) {
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-  }
-
-  /* évite que le menu passe sur 2 lignes en paysage sur tablette */
-  header nav ul {
-    gap: 1rem;
-  }
-
-  main,
-  section {
-    scroll-margin-top: 7rem; /* laisse plus de marge si le header est haut */
-  }
 }
