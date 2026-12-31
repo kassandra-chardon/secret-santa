@@ -383,30 +383,13 @@ textarea {
 /* Défilement doux vers les ancres, sauf si l'utilisateur
    a demandé à son système de réduire les animations */
 @media (prefers-reduced-motion: no-preference) {
-  html {
+  /*html {
     scroll-behavior: smooth;
-  }
+  }*/
 }
 
 /* Tablette et ordinateur (à partir de 48em, soit 768 px) */
 @media (min-width: 48em) {
-
-  /* L'en-tête reste en haut pendant le défilement.
-     Sur mobile, il prendrait trop de place à l'écran. */
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-  }
-
-  /* Une ancre ne doit pas arriver sous l'en-tête fixé
-     (contenu principal ciblé par le lien d'évitement, sections,
-     et cartes projets ciblées depuis les compétences du CV) */
-  main,
-  section,
-  .projet {
-    scroll-margin-top: 5rem;
-  }
 
   h2 {
     font-size: 1.8rem;
@@ -417,99 +400,32 @@ textarea {
     padding-bottom: 2.5rem;
   }
 
-  /* Page Contact : plus d'espace entre les coordonnées et le formulaire */
-  .contact {
-    gap: 4rem;
-    padding-top: 4rem;
-    padding-bottom: 4rem;
-  }
-
   fieldset {
     padding: 1.25rem 1.25rem 0.25rem;
   }
 
-  /* Sur grand écran, la photo est décalée vers la droite :
-     elle est plus large que son cadre (135 % de sa largeur),
-     et alignée sur son bord gauche. Ce qui dépasse à droite
-     sort donc de l'écran. (Avec cover, la photo ferait exactement
-     la largeur de son cadre : impossible de la décaler.)
-     Son cadre est le bandeau, ou la fenêtre avec l'effet de parallaxe
-     (voir la media query suivante). */
-  .hero {
-    min-height: 22rem;
-    background-size: 135% auto;
-    background-position: left center;
-  }
-
-  .hero h1 {
-    font-size: 3.5rem;
-  }
-
-  /* Boutons : la taille et les marges d'origine sur grand écran */
-  .hero .boutons {
-    font-size: 1.15rem;
-  }
-
-  /* Pied de page : le logo à gauche, liens et copyright à droite */
+  /* Pied de page : liens et copyright à droite */
   footer {
     flex-direction: row;
     justify-content: space-between;
     text-align: right;
   }
-
-  .bouton {
-    padding: 0.75rem 1.5rem;
-  }
-
-  /* Page d'accueil : projets sur deux colonnes
-     de même largeur (fr = une part de l'espace libre) */
-  .projets {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  /* En bref : trois colonnes. La 1re carte (titre visé)
-     occupe toute la ligne : grid-column: 1 / -1 l'étend de la 1re ligne
-     de la grille à la dernière (-1 = la dernière, quel que soit leur nombre).
-     Les trois suivantes se placent en dessous, une par colonne. */
-  .en-bref dl {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-
-  .en-bref dl div:first-of-type {
-    grid-column: 1 / -1;
-  }
-
-  /* Page d'accueil : la photo à gauche, le texte à droite.
-     Le texte est maintenant à côté de la photo : on reprend
-     le filtre diagonal des autres pages (voir .hero).
-     Seul le bandeau de la page d'accueil occupe les trois quarts de l'écran
-     (vh : pourcentage de la hauteur de la fenêtre). */
-  .presentation {
-    min-height: 75vh;
-    background-image:
-      linear-gradient(to bottom right, rgba(70, 10, 230, 0.9), rgba(25, 15, 45, 0.95)),
-      url("../images/fond-hero.jpg");
-    flex-direction: row;
-    gap: 3rem;
-    text-align: left;
-  }
-
-  .photo {
-    width: 17.5rem;
-    height: 17.5rem;
-  }
 }
 
-/* Effet de parallaxe : le dégradé défile avec le bandeau (scroll),
-   la photo reste immobile dans la fenêtre (fixed).
-   Deux conditions, reliées par « and » :
-   - grand écran : plusieurs navigateurs mobiles ignorent fixed,
-     et la photo y serait agrandie à la hauteur de tout l'écran ;
-   - l'utilisateur n'a pas demandé à réduire les animations :
-     un décalage de plans pendant le défilement peut donner
-     des vertiges ou des nausées à certaines personnes. */
-@media (min-width: 48em) and (prefers-reduced-motion: no-preference) {
-  .hero {
-    background-attachment: scroll, fixed;
+@media (min-width: 64em) {
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
   }
-}   
+
+  /* évite que le menu passe sur 2 lignes en paysage sur tablette */
+  header nav ul {
+    gap: 1rem;
+  }
+
+  main,
+  section {
+    scroll-margin-top: 7rem; /* laisse plus de marge si le header est haut */
+  }
+}
