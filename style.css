@@ -51,7 +51,9 @@ body {
     font-family: var(--police-texte);
     font-size: 1rem;
     line-height: 1.6;
+    text-align: justify;
 }
+
 h1 {
     font-family: var(--police-titre);
     font-size: 4rem;
@@ -62,7 +64,7 @@ h2, h3 {
 }
 
 a {
-    color: var(--accent);
+    color: var(--vert);
     font-weight: 600;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.3em;
@@ -134,7 +136,7 @@ h1::before {
 #titre a:hover, button:hover {
     color: var(--or);
     background-color: var(--blanc);
-    border-color: var(--or);
+    border: 1px solid var(--or);
 }
 
 header {
@@ -164,8 +166,11 @@ header p a::before {
     font-size: 1.5rem;
  }
 
-header nav a, main nav a {
+header nav a {
     color: var(--noir);
+}
+
+header nav a, main nav a {
     text-decoration: none;
     padding-bottom: 4px;
     border-bottom: 2px solid transparent;
@@ -259,6 +264,16 @@ main nav ul {
     border-radius: 8px;
 }
 
+/* pour modifier le style des champs de saisie des formulaires*/
+input:not([type="checkbox"]), /* on ajoute not[type="checkbox"] pour ne pas que cela s'applique à la case à cocher*/
+select, 
+textarea { 
+    width: 90%; /* le champ de saisie prend 90% de la largeur du conteneur*/
+    padding: 0.6rem;
+    border: 1px solid var(--vert);
+    border-radius: 4px;
+}
+
 .info legend,
 .budget legend, 
 .jaime legend, 
@@ -269,9 +284,11 @@ main nav ul {
   font-weight: bold;
 }
 /*je voulais que le texte ne soit plus en bas du cadre du message*/
+.info p,
+.budget p,
 .jaime p,
 .jaimepas p,
-.coordonnees,
+.coordonnees p,
 .message p {
     display: flex;
     flex-direction: column;
@@ -284,9 +301,10 @@ main nav ul {
 .budget {
     display: flex;
     flex-direction: column;
-    justify-content: center; /* centre verticalement */
-    align-items: center;     /* centre horizontalement */
+    justify-content: center;  /*centre verticalement */
 }
+
+
 
 :focus-visible {
   outline: 3px solid var(--rouge);
