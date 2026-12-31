@@ -207,8 +207,8 @@ main nav ul {
 
 #pour-qui > div {
     display: flex;
-    flex-direction: column;
-    gap: 1rem;
+    flex-wrap: wrap;
+    gap: 2rem;
 }
 
 .public-vise {
