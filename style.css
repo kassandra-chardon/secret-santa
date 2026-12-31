@@ -213,6 +213,7 @@ main nav ul {
 
 .public-vise {
     flex: 1;
+    min-width: 240px;
     padding: 1.5rem;
     background-color: var(--vert);
     color: var(--blanc);
@@ -422,9 +423,9 @@ textarea {
     text-align: right;
   }
 
-  #pour-qui > div {
+  /*#pour-qui > div {
     flex-direction: row;
     gap: 2rem;
-}
+}*/
 
 }
