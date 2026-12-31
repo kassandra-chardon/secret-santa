@@ -218,14 +218,17 @@ nav ul {
   background-color: var(--rouge);
 }
 
-.coteacote {
+.coteacote,
+.jaimeoupas {
     display: flex;
     gap: 2rem;
     flex-wrap: wrap;
 }
 
 .info,
-.budget {
+.budget,
+.jaime, 
+.jaimepas {
     flex: 1;
     min-width: 280px;
     padding: 1.5rem;
@@ -234,11 +237,23 @@ nav ul {
 }
 
 .info legend,
-.budget legend {
+.budget legend, 
+.jaime legend, 
+.jaimepas legend {
   font-size: 1.5rem;
   font-weight: bold;
 }
+/*je voulais que le texte ne soit plus en bas du cadre du message*/
+.jaime p,
+.jaimepas p {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centre le label et la zone de texte */
+    gap: 0.5rem;         /* petit espace entre le label et le cadre */
+    font-size: 1rem;
+}
 
+/*je voulais centrer le texte dans le champ de formulaire pour ne pas faire trop vide*/
 .budget {
     display: flex;
     flex-direction: column;
