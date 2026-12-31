@@ -139,6 +139,11 @@ h1::before {
     border: 1px solid var(--or);
 }
 
+button {
+    display: block;   /* transforme le bouton en bloc pour qu'il prenne sa propre ligne */
+    margin: 0 auto;   /* met une marge automatique à gauche et à droite pour le centrer */
+}
+
 header {
     display: flex;
     flex-wrap: wrap;
@@ -245,7 +250,7 @@ main nav ul {
 }
 
 .coteacote,
-.jaimeoupas {
+.champs-coteacote {
     display: flex;
     gap: 2rem;
     flex-wrap: wrap;
@@ -254,7 +259,6 @@ main nav ul {
 .info,
 .budget,
 .jaime, 
-.jaimepas,
 .coordonnees,
 .message {
     flex: 1;
@@ -277,7 +281,6 @@ textarea {
 .info legend,
 .budget legend, 
 .jaime legend, 
-.jaimepas legend,
 .coordonnees legend,
 .message legend {
   font-size: 1.5rem;
@@ -286,8 +289,6 @@ textarea {
 /*je voulais que le texte ne soit plus en bas du cadre du message*/
 .info p,
 .budget p,
-.jaime p,
-.jaimepas p,
 .coordonnees p,
 .message p {
     display: flex;
@@ -304,7 +305,18 @@ textarea {
     justify-content: center;  /*centre verticalement */
 }
 
+.champs-coteacote p {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
 
+.champs-coteacote textarea {
+    width: 100%; /* pour que les deux zones prennent toute la largeur de leur colonne */
+}
 
 :focus-visible {
   outline: 3px solid var(--rouge);
