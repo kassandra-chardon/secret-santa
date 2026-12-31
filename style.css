@@ -56,7 +56,7 @@ body {
 
 h1 {
     font-family: var(--police-titre);
-    font-size: 4rem;
+    font-size: clamp(2.5rem, 6vw, 4rem); /*adapté aux très petits écrans*/
 }
 
 h2, h3 {
@@ -224,13 +224,15 @@ main nav ul {
 
 #jaimeoupas > div{
     display: flex;
+    flex-wrap: wrap;
     gap: 2rem;
 }
 
-.oupas{
+.oupas {
     display: flex;
-    flex-wrap: wrap;
-    margin: 2rem;
+    flex-direction: column; /* pour que le h3 reste bien au-dessus de la liste ul */
+    flex: 1;
+    min-width: 240px;
     padding: 2rem;
     color: var(--blanc);
     border-radius: 8px;
@@ -258,7 +260,7 @@ main nav ul {
 
 .info,
 .budget,
-.jaime, 
+fieldset.jaime, 
 .coordonnees,
 .message {
     flex: 1;
